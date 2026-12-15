@@ -2,7 +2,7 @@
 
 **Data Analyst** in Columbus, OH. I use SQL, Power BI, Tableau and Python to answer business questions, and I run a local SEO agency where I put those skills to work for real clients.
 
-- 🔎 Open to data analyst, BI analyst and marketing analyst roles in Columbus, New York, the DC area and Texas, or remote
+- 🔎 Open to data analyst, BI analyst and marketing analyst roles in Columbus, New York, the DC area, Texas and the San Francisco Bay Area, or remote
 - 🎓 Data Analytics & Visualization Certificate, The Ohio State University
 
 ## Featured projects
